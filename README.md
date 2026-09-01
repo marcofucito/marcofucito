@@ -1,37 +1,88 @@
-<p align="center">
-  <img width="100%" src="./assets/hero.svg" alt="Marco Fucito — Security and Software Engineer, Product and Technical Owner" />
-  <br />
-  <a href="https://www.linkedin.com/in/marcofucito/"><img height="32" src="./assets/linkedin.svg" alt="Marco Fucito on LinkedIn" /></a>
-</p>
+<img width="100%" src="./assets/accent.svg" alt="" />
 
-<p align="center"><b>PERSONAL PROJECTS</b></p>
+<h1 align="center">Marco Fucito</h1>
 
-<img width="100%" src="./assets/agentgate.svg?v=2" alt="AgentGate — Security for AI agents" />
+<p align="center"><b>Security &amp; Software Engineer</b> · Product &amp; Technical Owner</p>
 
-<img width="100%" src="./assets/pharminet.svg" alt="PharmiNet — Pharmaceutical procurement platform and SaaS API" />
+<p align="center"><a href="https://www.linkedin.com/in/marcofucito/">LinkedIn</a> · <a href="https://github.com/marcofucito">GitHub</a></p>
 
-<img width="100%" src="./assets/roccarasogo.svg" alt="RoccarasoGo — iOS, Android and macOS app for real-time slope, avalanche and weather information" />
+## Personal projects
 
-<p align="center"><b>OPEN SOURCE CONTRIBUTIONS</b></p>
+| | Project | Focus |
+|:--:|:--|:--|
+| 🛡️ | **AgentGate** | Security for AI agents |
+| 💊 | **PharmiNet** | Pharmaceutical procurement platform &amp; SaaS API |
+| 🏔️ | **RoccarasoGo** | iOS, Android &amp; macOS app for real-time slopes, avalanche bulletins and weather |
 
-<a href="https://github.com/woocommerce/woocommerce-paypal-payments/pull/4435"><img width="100%" src="./assets/contrib-woocommerce-payments.svg" alt="WooCommerce PayPal Payments — view merged pull request 4435" /></a>
+## Open-source contributions
 
-<a href="https://github.com/MonitorControl/MonitorControl/pull/749"><img width="100%" src="./assets/contrib-monitorcontrol.svg" alt="MonitorControl — view merged pull request 749" /></a>
+<table>
+  <tr>
+    <td width="58"><img height="42" src="https://github.com/woocommerce.png" alt="WooCommerce" /></td>
+    <td><a href="https://github.com/woocommerce/woocommerce-paypal-payments/pull/4435"><b>WooCommerce PayPal Payments</b></a><br /><sub>Checkout validation</sub></td>
+    <td align="right"><a href="https://github.com/woocommerce/woocommerce-paypal-payments/pull/4435"><b>Merged PR #4435 →</b></a></td>
+  </tr>
+  <tr>
+    <td><img height="42" src="https://raw.githubusercontent.com/MonitorControl/MonitorControl/master/.github/Icon-cropped.png" alt="MonitorControl" /></td>
+    <td><a href="https://github.com/MonitorControl/MonitorControl/pull/749"><b>MonitorControl</b></a><br /><sub>Italian localization</sub></td>
+    <td align="right"><a href="https://github.com/MonitorControl/MonitorControl/pull/749"><b>Merged PR #749 →</b></a></td>
+  </tr>
+  <tr>
+    <td><img height="42" src="https://raw.githubusercontent.com/knadh/listmonk/master/docs/docs/content/images/logo.svg" alt="listmonk" /></td>
+    <td><b>listmonk</b><br /><sub>Italian localization</sub></td>
+    <td align="right"><a href="https://github.com/knadh/listmonk/pull/872"><b>PR #872</b></a> · <a href="https://github.com/knadh/listmonk/pull/494"><b>#494 →</b></a></td>
+  </tr>
+  <tr>
+    <td><img height="42" src="https://raw.githubusercontent.com/berkaycatak/adaptive_platform_ui/main/example/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png" alt="adaptive_platform_ui" /></td>
+    <td><a href="https://github.com/berkaycatak/adaptive_platform_ui/pull/75"><b>adaptive_platform_ui</b></a><br /><sub>iOS native tab bar behavior</sub></td>
+    <td align="right"><a href="https://github.com/berkaycatak/adaptive_platform_ui/pull/75"><b>Merged PR #75 →</b></a></td>
+  </tr>
+  <tr>
+    <td><img height="42" src="https://github.com/woocommerce.png" alt="WooCommerce" /></td>
+    <td><a href="https://github.com/woocommerce/woocommerce-rest-api-docs/pull/210"><b>WooCommerce REST API Docs</b></a><br /><sub>API examples and documentation</sub></td>
+    <td align="right"><a href="https://github.com/woocommerce/woocommerce-rest-api-docs/pull/210"><b>Merged PR #210 →</b></a></td>
+  </tr>
+</table>
 
-<a href="https://github.com/knadh/listmonk/pulls?q=is%3Apr+author%3Amarcofucito+is%3Amerged"><img width="100%" src="./assets/contrib-listmonk.svg" alt="listmonk — view merged pull requests 872 and 494" /></a>
+## Awards
 
-<a href="https://github.com/berkaycatak/adaptive_platform_ui/pull/75"><img width="100%" src="./assets/contrib-adaptive-ui.svg" alt="adaptive_platform_ui — view merged pull request 75" /></a>
+| 🏆 Bending Spoons &amp; OpenAI Award | 🏆 Apple WWDC Scholarship ×2 |
+|:--|:--|
+| HackRome 2026 · SkyRescue | 2017 · 2018 |
 
-<a href="https://github.com/woocommerce/woocommerce-rest-api-docs/pull/210"><img width="100%" src="./assets/contrib-woocommerce-docs.svg" alt="WooCommerce REST API Docs — view merged pull request 210" /></a>
+## Skills &amp; stack
 
-<p align="center"><b>AWARDS</b></p>
+`CyberArk PAM / EPM / Identity` · `IAM` · `Cloudflare` · `Linux` · `Docker` · `Caddy` · `VPN` · `WAF`
 
-<img width="100%" src="./assets/awards.svg?v=2" alt="Bending Spoons and OpenAI Award, Apple WWDC Scholarship" />
+`Python` · `FastAPI` · `REST APIs` · `PHP` · `MySQL` · `Supabase` · `Firebase` · `SOAP`
 
-<img width="100%" src="./assets/skills.svg" alt="Skills and stack" />
+`Flutter / Dart` · `Swift` · `iOS / Android / macOS` · `Git` · `Bash` · `ChatGPT` · `Codex` · `Claude Code`
 
-<img width="100%" src="./assets/education.svg" alt="Education" />
+## Education
 
-<p align="center"><b>CERTIFICATIONS · 25</b></p>
+| 🎓 | |
+|:--:|:--|
+| Apple Developer Academy | Università Federico II |
+| BSc Computer Engineering | Università degli Studi di Napoli Federico II |
+| Cyber HackAdemy | Network, cloud, IoT &amp; defensive security |
 
-<img width="100%" src="./assets/certifications.svg?v=2" alt="25 professional certifications" />
+## Certifications
+
+<details>
+<summary><b>25 certifications — show full list</b></summary>
+
+<br />
+
+| Security &amp; identity | Platform &amp; networking | Productivity &amp; Apple |
+|:--|:--|:--|
+| CyberArk Endpoint Privilege Manager (EPM) Certified Delivery Engineer | Delinea Secret Server Engineer | WordPress Installation &amp; Configuration |
+| CyberArk Defender - EPM | Delinea Secret Server Associate | Themes &amp; Plugins |
+| CyberArk CPE EPM - Endpoint Privilege Manager (EPM) | Delinea International Pre-Sales Sales Engineer | Increasing Security &amp; Configuring Theme and Plugin Files |
+| CyberArk CSP EPM - Endpoint Privilege Manager (EPM) | Palo Alto Panorama 9.0: Manage Firewalls at Scale | Microsoft PowerPoint (Office 2016) |
+| CyberArk PAM Certified Pre-Sales Engineer | MTA: Security Fundamentals - Certified 2021 | Microsoft Office Specialist: Excel 2016 |
+| CyberArk PAM Certified Sales Professional | MTA: Networking Fundamentals - Certified 2021 | Microsoft Office Specialist: Word 2016 |
+| CyberArk Trustee | CompTIA A+ Core 2: Social Engineering Attacks | Apple Teacher with Swift Playgrounds |
+| Public Key Infrastructure and Certificate Distribution | EASA A1/A3 Examination - UAS Remote Pilot | Apple Teacher |
+|  |  | Google Street View - Certified Photographer |
+
+</details>
