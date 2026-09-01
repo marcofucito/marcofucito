@@ -6,7 +6,7 @@
 
 <p align="center"><b>PERSONAL PROJECTS</b></p>
 
-<img width="100%" src="./assets/agentgate.svg" alt="AgentGate — Security for AI agents" />
+<img width="100%" src="./assets/agentgate.svg?v=2" alt="AgentGate — Security for AI agents" />
 
 <img width="100%" src="./assets/pharminet.svg" alt="PharmiNet — Pharmaceutical procurement platform and SaaS API" />
 
@@ -26,10 +26,12 @@
 
 <p align="center"><b>AWARDS</b></p>
 
-<img width="100%" src="./assets/awards.svg" alt="Bending Spoons and OpenAI Award, Apple WWDC Scholarship" />
+<img width="100%" src="./assets/awards.svg?v=2" alt="Bending Spoons and OpenAI Award, Apple WWDC Scholarship" />
 
 <img width="100%" src="./assets/skills.svg" alt="Skills and stack" />
 
 <img width="100%" src="./assets/education.svg" alt="Education" />
 
-<img width="100%" src="./assets/certifications.svg" alt="25 professional certifications" />
+<p align="center"><b>CERTIFICATIONS · 25</b></p>
+
+<img width="100%" src="./assets/certifications.svg?v=2" alt="25 professional certifications" />
