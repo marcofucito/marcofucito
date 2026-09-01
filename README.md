@@ -1,10 +1,8 @@
-<img width="100%" src="./assets/accent.svg" alt="" />
+<img width="100%" src="./assets/hero.svg?v=3" alt="Marco Fucito — Security and Software Engineer, Product and Technical Owner" />
 
-<h1 align="center">Marco Fucito</h1>
-
-<p align="center"><b>Security &amp; Software Engineer</b> · Product &amp; Technical Owner</p>
-
-<p align="center"><a href="https://www.linkedin.com/in/marcofucito/">LinkedIn</a> · <a href="https://github.com/marcofucito">GitHub</a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/marcofucito/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Marco Fucito on LinkedIn" /></a>
+</p>
 
 ## Personal projects
 
