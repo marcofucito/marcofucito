@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/hero.svg" alt="Marco Fucito — AI, Product, Engineering" />
+  <img width="100%" src="./assets/hero.svg" alt="Marco Fucito — Security and Software Engineer, Product and Technical Owner" />
 </p>
 
 <p align="center">

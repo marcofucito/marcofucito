@@ -10,7 +10,7 @@
   <path d="M0 282C166 226 286 357 460 282C634 207 733 232 879 286C1025 340 1106 224 1200 204V360H0V282Z" fill="#02030A" fill-opacity=".34"/>
   <path d="M74 74H129" stroke="#A78BFA" stroke-width="3"/><path d="M74 74V129" stroke="#A78BFA" stroke-width="3"/>
   <text x="74" y="166" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="4">MARCO FUCITO</text>
-  <text x="78" y="214" fill="#C4B5FD" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="3">AI · PRODUCT · ENGINEERING</text>
+  <text x="78" y="214" fill="#C4B5FD" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8">SECURITY &amp; SOFTWARE ENGINEER · PRODUCT &amp; TECHNICAL OWNER</text>
   <text x="78" y="274" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="19">Building useful things — deliberately.</text>
   <circle cx="1036" cy="177" r="85" stroke="#C4B5FD" stroke-opacity=".35"/><circle cx="1036" cy="177" r="48" stroke="#C4B5FD" stroke-opacity=".55"/>
   <path d="M1016 177L1030 191L1060 157" stroke="#F5F3FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
