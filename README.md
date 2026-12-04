@@ -115,6 +115,7 @@
 
 - [Il Mattino · Gli Apple boys in California per programmare il futuro](https://www.ilmattino.it/innovazione/news/napoli_apple_california-2476514.html) · June 1, 2017
 - [Il Mattino · Selfie con Cook e sciarpe del Napoli, ragazzi dell’Academy in California](https://www.ilmattino.it/innovazione/turismo/selfie_con_cook_e_sciarpe_del_napoli_i_ragazzi_della_ios_academy_in_california-2484755.html) · June 5, 2017
+- [Il Mattino · Da San Giovanni a San Jose: volano gli sviluppatori Apple](https://www.ilmattino.it/innovazione/news/napoli_apple_sviluppatori_san_jose-3685290.html) · April 22, 2018
 - [Università Federico II · Apple Developer Academy group photo](https://www.unina.it/it/visualizzatore?query=%2F-%2F16480458-chiamata-per-futuri-sviluppatori-) · May 4, 2018
 
 ## Skills &amp; stack
