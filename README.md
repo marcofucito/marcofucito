@@ -9,7 +9,7 @@
 | | Project | Focus |
 |:--:|:--|:--|
 | <img src="./assets/agentgate-icon.svg" width="32" height="32" alt="" /> | **AgentGate** | Security for AI agents |
-| <img src="./assets/pharminet-icon.png" width="32" height="32" alt="" /> | **PharmiNet** | Pharmaceutical procurement platform &amp; SaaS API |
+| <img src="./assets/pharminet-icon.svg" width="32" height="32" alt="" /> | **PharmiNet** | Pharmaceutical procurement platform &amp; SaaS API |
 | <img src="https://roccarasogo.it/img/roccaraso-go-icona-144.png" width="32" height="32" alt="" /> | **[RoccarasoGo](https://roccarasogo.it/)** | iOS, Android &amp; macOS app for real-time slopes, avalanche bulletins and weather<br />[Download on the App Store](https://apps.apple.com/it/app/roccaraso-go/id6758835216) · [Google Play beta](https://roccarasogo.it/android/) |
 
 ## Open-source contributions
@@ -22,13 +22,13 @@
     <th align="left">Contribution</th>
   </tr>
   <tr>
-    <td width="58"><img height="42" src="https://cdn.simpleicons.org/paypal/0070ba" alt="PayPal" /></td>
+    <td width="58"><img height="42" src="https://www.paypalobjects.com/webstatic/icon/pp258.png" alt="PayPal" /></td>
     <td><a href="https://github.com/woocommerce/woocommerce-paypal-payments"><b>WooCommerce PayPal Payments</b></a><br /><sub>Checkout validation for PayPal card payments</sub></td>
     <td><b><a href="https://wordpress.org/plugins/woocommerce-paypal-payments/">700,000+ active WordPress installations</a></b></td>
     <td><img src="./assets/github-pr-merged.svg" width="16" height="16" alt="" /> <a href="https://github.com/woocommerce/woocommerce-paypal-payments/pull/4435">Merged PR #4435</a></td>
   </tr>
   <tr>
-    <td width="58"><img height="42" src="https://raw.githubusercontent.com/abandoft/webview_all/main/docs/public/favicon.svg" alt="" /></td>
+    <td width="58"><img width="42" height="42" src="./assets/webview-all-icon.png" alt="" /></td>
     <td><a href="https://github.com/abandoft/webview_all"><b>WebView All</b></a><br /><sub>Fixed two WKWebView lifecycle bugs on iOS</sub></td>
     <td><b><a href="https://pub.dev/packages/webview_all/score">24.9K pub.dev downloads / 30 days</a></b><br /><b><a href="https://github.com/abandoft/webview_all/stargazers">161 GitHub stars</a></b></td>
     <td><img src="./assets/github-pr-merged.svg" width="16" height="16" alt="" /> <a href="https://github.com/abandoft/webview_all/pull/65">Merged PR #65</a><br /><a href="https://pub.dev/packages/webview_all/install">Install for Flutter</a></td>
@@ -51,7 +51,7 @@
         <summary><b><img src="./assets/github-pr-open.svg" width="16" height="16" alt="" /> 3 open pull requests</b></summary>
         <table>
           <tr>
-            <td width="58"><img height="42" src="https://cdn.simpleicons.org/paypal/0070ba" alt="PayPal" /></td>
+            <td width="58"><img height="42" src="https://www.paypalobjects.com/webstatic/icon/pp258.png" alt="PayPal" /></td>
             <td><a href="https://github.com/woocommerce/woocommerce-paypal-payments"><b>WooCommerce PayPal Payments</b></a><br /><sub>Clarify the cardholder name field placeholder</sub></td>
             <td><b><a href="https://wordpress.org/plugins/woocommerce-paypal-payments/">700,000+ active WordPress installations</a></b></td>
             <td><img src="./assets/github-pr-open.svg" width="16" height="16" alt="" /> <a href="https://github.com/woocommerce/woocommerce-paypal-payments/pull/4399">Open PR #4399</a></td>
@@ -63,7 +63,7 @@
             <td><img src="./assets/github-pr-open.svg" width="16" height="16" alt="" /> <a href="https://github.com/WPManageNinja/easy-code-manager/pull/56">Open PR #56</a></td>
           </tr>
           <tr>
-            <td width="58"><img height="42" src="https://raw.githubusercontent.com/abandoft/webview_all/main/docs/public/favicon.svg" alt="" /></td>
+            <td width="58"><img width="42" height="42" src="./assets/webview-all-icon.png" alt="" /></td>
             <td><a href="https://github.com/abandoft/webview_all"><b>WebView All</b></a><br /><sub>Make app-provided WebView resource request deadlines configurable</sub></td>
             <td><b><a href="https://pub.dev/packages/webview_all/score">24.9K pub.dev downloads / 30 days</a></b><br /><b><a href="https://github.com/abandoft/webview_all/stargazers">161 GitHub stars</a></b></td>
             <td><img src="./assets/github-pr-open.svg" width="16" height="16" alt="" /> <a href="https://github.com/abandoft/webview_all/pull/53">Open PR #53</a></td>
@@ -100,13 +100,6 @@
 | [WooCommerce PayPal Payments](https://github.com/woocommerce/woocommerce-paypal-payments) | <img src="./assets/github-issue-closed.svg" width="16" height="16" alt="Closed issue" /> [Card authentication starts with invalid checkout fields #4434](https://github.com/woocommerce/woocommerce-paypal-payments/issues/4434) | [700,000+ active WordPress installations](https://wordpress.org/plugins/woocommerce-paypal-payments/) |
 | [listmonk](https://github.com/knadh/listmonk) | <img src="./assets/github-issue-closed.svg" width="16" height="16" alt="Closed issue" /> [Sent email status #469](https://github.com/knadh/listmonk/issues/469) | [8.7M Docker Hub pulls](https://hub.docker.com/r/listmonk/listmonk/) |
 | [listmonk](https://github.com/knadh/listmonk) | <img src="./assets/github-issue-closed.svg" width="16" height="16" alt="Closed issue" /> [Querying subscribers through the API #451](https://github.com/knadh/listmonk/issues/451) | [8.7M Docker Hub pulls](https://hub.docker.com/r/listmonk/listmonk/) |
-
-</details>
-
-<details>
-<summary><b><img src="./assets/github-pr-closed.svg" width="16" height="16" alt="" /> Closed pull request</b></summary>
-
-- <img src="./assets/github-pr-closed.svg" width="16" height="16" alt="Closed pull request" /> [WebView All #52 · Android renderer crash fix](https://github.com/abandoft/webview_all/pull/52) · Closed without merge
 
 </details>
 

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>PharmiNet iOS App Icon</title>
+  <desc>Minimal green pharmaceutical network icon with stylized pharmacy cross and interconnected nodes.</desc>
+
+  <defs>
+    <linearGradient id="bgGradient" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00B96B"/>
+      <stop offset="1" stop-color="#007E4A"/>
+    </linearGradient>
+
+    <linearGradient id="crossGradient" x1="512" y1="205" x2="512" y2="835" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EAF8EF"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="120" y="120" width="784" height="784" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#00683F" flood-opacity="0.16"/>
+    </filter>
+
+    <filter id="nodeShadow" x="220" y="220" width="584" height="584" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#00683F" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- iOS-style icon background: App Store source icons are submitted square;
+       iOS applies the final corner mask, but this preview includes rounded corners. -->
+  <rect width="1024" height="1024" rx="184" fill="url(#bgGradient)"/>
+
+  <!-- Minimal pharmaceutical cross -->
+  <g filter="url(#softShadow)">
+    <path
+      d="
+        M 432 168
+        H 592
+        C 628.45 168 658 197.55 658 234
+        V 378
+        H 802
+        C 838.45 378 868 407.55 868 444
+        V 580
+        C 868 616.45 838.45 646 802 646
+        H 658
+        V 790
+        C 658 826.45 628.45 856 592 856
+        H 432
+        C 395.55 856 366 826.45 366 790
+        V 646
+        H 222
+        C 185.55 646 156 616.45 156 580
+        V 444
+        C 156 407.55 185.55 378 222 378
+        H 366
+        V 234
+        C 366 197.55 395.55 168 432 168
+        Z"
+      fill="url(#crossGradient)"
+    />
+  </g>
+
+  <!-- Subtle white separation behind the network for small-size legibility -->
+  <g opacity="0.95">
+    <path
+      d="M 335 512
+         C 360 386, 448 296, 512 296
+         C 576 296, 664 386, 689 512
+         C 664 638, 576 728, 512 728
+         C 448 728, 360 638, 335 512"
+      stroke="#FFFFFF"
+      stroke-width="74"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+  </g>
+
+  <!-- Interconnected pharmacy network -->
+  <g filter="url(#nodeShadow)">
+    <path
+      d="M 335 512
+         C 360 386, 448 296, 512 296
+         C 576 296, 664 386, 689 512
+         C 664 638, 576 728, 512 728
+         C 448 728, 360 638, 335 512"
+      stroke="#009B5B"
+      stroke-width="38"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+
+    <circle cx="512" cy="319" r="39" fill="#009B5B"/>
+    <circle cx="689" cy="512" r="39" fill="#009B5B"/>
+    <circle cx="512" cy="705" r="39" fill="#009B5B"/>
+    <circle cx="335" cy="512" r="39" fill="#009B5B"/>
+  </g>
+</svg>
