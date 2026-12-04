@@ -9,8 +9,8 @@
 | | Project | Focus |
 |:--:|:--|:--|
 | 🛡️ | **AgentGate** | Security for AI agents |
-| 💊 | **PharmiNet** | Pharmaceutical procurement platform &amp; SaaS API |
-| 🏔️ | **[RoccarasoGo](https://roccarasogo.it/)** | iOS, Android &amp; macOS app for real-time slopes, avalanche bulletins and weather<br />[Download on the App Store](https://apps.apple.com/it/app/roccaraso-go/id6758835216) |
+| <img src="./assets/pharminet-icon.png" width="32" height="32" alt="" /> | **PharmiNet** | Pharmaceutical procurement platform &amp; SaaS API |
+| <img src="https://roccarasogo.it/img/roccaraso-go-icona-144.png" width="32" height="32" alt="" /> | **[RoccarasoGo](https://roccarasogo.it/)** | iOS, Android &amp; macOS app for real-time slopes, avalanche bulletins and weather<br />[Download on the App Store](https://apps.apple.com/it/app/roccaraso-go/id6758835216) · [Google Play beta](https://roccarasogo.it/android/) |
 
 ## Open-source contributions
 
@@ -22,7 +22,7 @@
     <th align="left">Contribution</th>
   </tr>
   <tr>
-    <td width="58"><img height="42" src="https://github.com/woocommerce.png" alt="" /></td>
+    <td width="58"><img height="42" src="https://www.paypalobjects.com/webstatic/icon/pp258.png" alt="PayPal" /></td>
     <td><a href="https://github.com/woocommerce/woocommerce-paypal-payments"><b>WooCommerce PayPal Payments</b></a><br /><sub>Checkout validation for PayPal card payments</sub></td>
     <td><b><a href="https://wordpress.org/plugins/woocommerce-paypal-payments/">700,000+ active WordPress installations</a></b></td>
     <td><a href="https://github.com/woocommerce/woocommerce-paypal-payments/pull/4435">Merged PR #4435</a></td>
@@ -46,7 +46,7 @@
     <td><a href="https://github.com/woocommerce/woocommerce-rest-api-docs/pull/210">Merged PR #210</a></td>
   </tr>
   <tr>
-    <td width="58"><img height="42" src="https://github.com/woocommerce.png" alt="" /></td>
+    <td width="58"><img height="42" src="https://www.paypalobjects.com/webstatic/icon/pp258.png" alt="PayPal" /></td>
     <td><a href="https://github.com/woocommerce/woocommerce-paypal-payments"><b>WooCommerce PayPal Payments</b></a><br /><sub>Clarify the cardholder name field placeholder</sub></td>
     <td><b><a href="https://wordpress.org/plugins/woocommerce-paypal-payments/">700,000+ active WordPress installations</a></b></td>
     <td><a href="https://github.com/woocommerce/woocommerce-paypal-payments/pull/4399">Open PR #4399</a></td>
@@ -96,7 +96,7 @@
 
 | 🏆 [2 HackRome awards · Bending Spoons &amp; OpenAI](https://devpost.com/software/airrescue) | 🏆 Apple WWDC Scholarship ×2 |
 |:--|:--|
-| HackRome 2026 · [SkyRescue](https://github.com/RobertoD91/SkyRescue_HackRome2026) · [iOS app contribution](https://github.com/RobertoD91/SkyRescue_HackRome2026/commit/452b0b10dccb54c29259324ccd016262c944f50b) | 2017 · 2018 |
+| HackRome 2026 · [SkyRescue](https://github.com/RobertoD91/SkyRescue_HackRome2026) · [iOS app contribution](https://github.com/RobertoD91/SkyRescue_HackRome2026/commit/452b0b10dccb54c29259324ccd016262c944f50b) | [2017 · Il Mattino](https://www.ilmattino.it/innovazione/news/napoli_apple_california-2476514.html) · 2018 |
 
 ## Skills &amp; stack
 
