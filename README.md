@@ -28,12 +28,6 @@
     <td><a href="https://github.com/woocommerce/woocommerce-paypal-payments/pull/4435">Merged PR #4435</a></td>
   </tr>
   <tr>
-    <td width="58"><img height="42" src="https://github.com/WPManageNinja.png" alt="" /></td>
-    <td><a href="https://github.com/WPManageNinja/easy-code-manager"><b>FluentSnippets</b></a><br /><sub>Proposed a fix for frontend-only PHP snippets running in WordPress admin</sub></td>
-    <td><b><a href="https://wordpress.org/plugins/easy-code-manager/">60,000+ active WordPress installations</a></b></td>
-    <td><a href="https://github.com/WPManageNinja/easy-code-manager/pull/56">Open PR #56</a></td>
-  </tr>
-  <tr>
     <td width="58"><img height="42" src="https://github.com/abandoft.png" alt="" /></td>
     <td><a href="https://github.com/abandoft/webview_all"><b>WebView All</b></a><br /><sub>Fixed two WKWebView lifecycle bugs on iOS</sub></td>
     <td><b><a href="https://pub.dev/packages/webview_all/score">24.9K pub.dev downloads / 30 days</a></b><br /><b><a href="https://github.com/abandoft/webview_all/stargazers">161 GitHub stars</a></b></td>
@@ -50,6 +44,24 @@
     <td><a href="https://github.com/woocommerce/woocommerce-rest-api-docs"><b>WooCommerce REST API Docs</b></a><br /><sub>API examples and documentation</sub></td>
     <td><b><a href="https://github.com/woocommerce/woocommerce-rest-api-docs/stargazers">154 GitHub stars</a></b><br /><b><a href="https://github.com/woocommerce/woocommerce-rest-api-docs/forks">137 forks</a></b></td>
     <td><a href="https://github.com/woocommerce/woocommerce-rest-api-docs/pull/210">Merged PR #210</a></td>
+  </tr>
+  <tr>
+    <td width="58"><img height="42" src="https://github.com/woocommerce.png" alt="" /></td>
+    <td><a href="https://github.com/woocommerce/woocommerce-paypal-payments"><b>WooCommerce PayPal Payments</b></a><br /><sub>Clarify the cardholder name field placeholder</sub></td>
+    <td><b><a href="https://wordpress.org/plugins/woocommerce-paypal-payments/">700,000+ active WordPress installations</a></b></td>
+    <td><a href="https://github.com/woocommerce/woocommerce-paypal-payments/pull/4399">Open PR #4399</a></td>
+  </tr>
+  <tr>
+    <td width="58"><img height="42" src="https://github.com/WPManageNinja.png" alt="" /></td>
+    <td><a href="https://github.com/WPManageNinja/easy-code-manager"><b>FluentSnippets</b></a><br /><sub>Proposed a fix for frontend-only PHP snippets running in WordPress admin</sub></td>
+    <td><b><a href="https://wordpress.org/plugins/easy-code-manager/">60,000+ active WordPress installations</a></b></td>
+    <td><a href="https://github.com/WPManageNinja/easy-code-manager/pull/56">Open PR #56</a></td>
+  </tr>
+  <tr>
+    <td width="58"><img height="42" src="https://github.com/abandoft.png" alt="" /></td>
+    <td><a href="https://github.com/abandoft/webview_all"><b>WebView All</b></a><br /><sub>Make app-provided WebView resource request deadlines configurable</sub></td>
+    <td><b><a href="https://pub.dev/packages/webview_all/score">24.9K pub.dev downloads / 30 days</a></b><br /><b><a href="https://github.com/abandoft/webview_all/stargazers">161 GitHub stars</a></b></td>
+    <td><a href="https://github.com/abandoft/webview_all/pull/53">Open PR #53</a></td>
   </tr>
   <tr>
     <td width="58"><img height="42" src="https://raw.githubusercontent.com/knadh/listmonk/master/docs/docs/content/images/logo.svg" alt="" /></td>
