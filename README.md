@@ -111,7 +111,7 @@
 |:--|:--|
 | HackRome 2026 · [SkyRescue](https://github.com/RobertoD91/SkyRescue_HackRome2026) · [iOS app contribution](https://github.com/RobertoD91/SkyRescue_HackRome2026/commit/452b0b10dccb54c29259324ccd016262c944f50b) | 2017 · 2018 |
 
-### WWDC press coverage
+### Apple WWDC Scholarship press coverage
 
 - [Il Mattino · Gli Apple boys in California per programmare il futuro](https://www.ilmattino.it/innovazione/news/napoli_apple_california-2476514.html) · June 1, 2017
 - [Il Mattino · Selfie con Cook e sciarpe del Napoli, ragazzi dell’Academy in California](https://www.ilmattino.it/innovazione/turismo/selfie_con_cook_e_sciarpe_del_napoli_i_ragazzi_della_ios_academy_in_california-2484755.html) · June 5, 2017
