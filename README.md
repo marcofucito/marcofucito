@@ -10,7 +10,7 @@
 |:--:|:--|:--|
 | 🛡️ | **AgentGate** | Security for AI agents |
 | 💊 | **PharmiNet** | Pharmaceutical procurement platform &amp; SaaS API |
-| 🏔️ | **RoccarasoGo** | iOS, Android &amp; macOS app for real-time slopes, avalanche bulletins and weather |
+| 🏔️ | **[RoccarasoGo](https://roccarasogo.it/)** | iOS, Android &amp; macOS app for real-time slopes, avalanche bulletins and weather<br />[Download on the App Store](https://apps.apple.com/it/app/roccaraso-go/id6758835216) |
 
 ## Open-source contributions
 
