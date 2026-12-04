@@ -74,13 +74,13 @@
   </tr>
   <tr>
     <td width="58"><img height="42" src="https://raw.githubusercontent.com/knadh/listmonk/master/docs/docs/content/images/favicon.png" alt="" /></td>
-    <td><a href="https://github.com/knadh/listmonk"><b>listmonk</b></a><br /><sub>Italian localization</sub></td>
+    <td><a href="https://github.com/knadh/listmonk"><b>listmonk</b></a><br /><sub>Localization</sub></td>
     <td><b><a href="https://hub.docker.com/r/listmonk/listmonk/">8.7M Docker Hub pulls</a></b><br /><b><a href="https://github.com/knadh/listmonk/stargazers">24.6K GitHub stars</a></b></td>
     <td><img src="./assets/github-pr-merged.svg" width="16" height="16" alt="" /> <a href="https://github.com/knadh/listmonk/pull/872">Merged PR #872</a><br /><img src="./assets/github-pr-merged.svg" width="16" height="16" alt="" /> <a href="https://github.com/knadh/listmonk/pull/494">Merged PR #494</a></td>
   </tr>
   <tr>
     <td width="58"><img height="42" src="https://raw.githubusercontent.com/MonitorControl/MonitorControl/master/.github/Icon-cropped.png" alt="" /></td>
-    <td><a href="https://github.com/MonitorControl/MonitorControl"><b>MonitorControl</b></a><br /><sub>Italian localization</sub></td>
+    <td><a href="https://github.com/MonitorControl/MonitorControl"><b>MonitorControl</b></a><br /><sub>Localization</sub></td>
     <td><b><a href="https://github.com/MonitorControl/MonitorControl/releases">1.99M GitHub release downloads (.dmg)</a></b><br /><b><a href="https://github.com/MonitorControl/MonitorControl/stargazers">34.9K GitHub stars</a></b></td>
     <td><img src="./assets/github-pr-merged.svg" width="16" height="16" alt="" /> <a href="https://github.com/MonitorControl/MonitorControl/pull/749">Merged PR #749</a></td>
   </tr>
