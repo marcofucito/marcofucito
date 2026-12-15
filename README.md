@@ -12,7 +12,6 @@ I’m **Marco Fucito**, a security and software engineer focused on privileged a
 |:--:|:--|:--|
 | <img src="./assets/agentgate-icon.svg" width="32" height="32" alt="" /> | **AgentGate** | Security for AI agents |
 | <img src="./assets/pharminet-icon.svg" width="32" height="32" alt="" /> | **PharmiNet** | Pharmaceutical procurement platform &amp; SaaS API |
-| <img src="https://roccarasogo.it/img/roccaraso-go-icona-144.png" width="32" height="32" alt="" /> | **[RoccarasoGo](https://roccarasogo.it/)** | iOS, Android &amp; macOS app for real-time slopes, avalanche bulletins and weather<br />[Download on the App Store](https://apps.apple.com/it/app/roccaraso-go/id6758835216) · [Google Play beta](https://roccarasogo.it/android/) |
 
 ## Open-source contributions
 
