@@ -4,7 +4,7 @@
   <a href="https://www.linkedin.com/in/marcofucito/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Marco Fucito on LinkedIn" /></a>
 </p>
 
-I’m **Marco Fucito**, a security and software engineer focused on privileged access management (PAM), Flutter development, and open-source contributions.
+I’m **Marco Fucito**, ingegnere informatico focused in security e sviluppo
 
 ## Personal projects
 
